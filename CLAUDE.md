@@ -20,13 +20,19 @@ Start-Process "tictactoe.html"
 
 ## Git workflow
 
-After every task that changes files, commit and push before reporting done:
+**Commit and push after every task that changes files — before reporting done.** This is the save mechanism for the project; never leave completed work uncommitted.
 
 ```powershell
 git add <changed-files>
-git commit -m "descriptive message"
+git commit -m "short imperative summary of what changed and why"
 git push
 ```
+
+Rules for commits:
+- Stage only the files relevant to the task — not everything with `git add .`
+- Write the message in the imperative ("Add enemy type", not "Added" or "Adding")
+- Include a short body line if the why isn't obvious from the title
+- Push immediately after committing — a local-only commit is not a save point
 
 Remote is `origin` → `main` on `https://github.com/tail3-vv/browser-games.git`.
 
